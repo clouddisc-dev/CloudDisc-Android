@@ -1,0 +1,259 @@
+{
+  "schema": 1,
+  "result": "PASS",
+  "baseline": "CloudDisc-Android 2.6.2 / versionCode 21",
+  "scope": "Public sanitized source copy; internal archives and original project are not included.",
+  "fileCountIncludingThisReport": 36,
+  "publicUrlDomainsReviewed": [
+    "%s",
+    "127.0.0.1",
+    "github.com",
+    "maven.aliyun.com",
+    "pan.baidu.com",
+    "schemas.android.com",
+    "www.apache.org"
+  ],
+  "checks": {
+    "requiredSourceAndResources": {
+      "passed": true,
+      "preservedOriginalFiles": 33,
+      "expectedOriginalFiles": 33,
+      "missing": []
+    },
+    "onlyIntendedSourceChanges": {
+      "passed": true,
+      "modified": [
+        "app/src/main/python/yd_api.py",
+        "app/src/main/python/yd_player.py",
+        "app/src/main/python/yd_sources.py",
+        "app/src/main/python/yd_ui.html",
+        "gradle.properties"
+      ],
+      "unexpectedModified": [],
+      "removedUpstreamScript": true
+    },
+    "duplicates": {
+      "passed": true,
+      "groups": []
+    },
+    "credentialsAndPrivateConfig": {
+      "passed": true,
+      "hardcodedSecretHits": [],
+      "runtimeConfigFiles": []
+    },
+    "specificSourceRemoval": {
+      "passed": true,
+      "hits": []
+    },
+    "personalPathRemoval": {
+      "passed": true,
+      "hits": []
+    },
+    "audioAndArtifactExclusion": {
+      "passed": true,
+      "audioFiles": [],
+      "artifactOrTempFiles": []
+    },
+    "pythonSyntax": {
+      "passed": true,
+      "fileCount": 7,
+      "errors": []
+    },
+    "javascriptSyntax": {
+      "passed": true,
+      "inlineScriptCount": 1,
+      "method": "node --check"
+    },
+    "releaseBuild": {
+      "passed": true,
+      "task": ":app:assembleRelease",
+      "artifactExcludedFromZip": true,
+      "apkBytes": 17568225,
+      "apkSha256": "C77D27D93A67463506218A4258861055315EFDB2BBED1AD50E6FCED2230BFA34"
+    },
+    "builtApkContent": {
+      "passed": true,
+      "entryCount": 38,
+      "specificSourceHits": [],
+      "audioEntries": [],
+      "credentialEntries": []
+    }
+  },
+  "manifestExcludingThisReport": [
+    {
+      "path": ".gitignore",
+      "bytes": 511,
+      "sha256": "A3B3D8DC053B8330502C901E2926862BE0628298063AE29A03D0BEDFFBAFFF8E"
+    },
+    {
+      "path": "README.md",
+      "bytes": 7222,
+      "sha256": "AA67A5D9C17F1BCD76F618C22A1A61EC7A977067785753AC0DEFF368CC8B7850"
+    },
+    {
+      "path": "app/build.gradle.kts",
+      "bytes": 2537,
+      "sha256": "37F71C1867A3048DD3C979959F0A67F7E5DD1818FCDB3C41384B8C2B88DDF7B1"
+    },
+    {
+      "path": "app/proguard-rules.pro",
+      "bytes": 148,
+      "sha256": "F445317AE53B6A49F5E1885F60ECD7E21E2A36A1C82C517F90C5FA36B84DE24F"
+    },
+    {
+      "path": "app/src/androidTest/java/com/clouddisc/android/MediaStorePublisherInstrumentedTest.java",
+      "bytes": 10123,
+      "sha256": "B626BABF50508E8D67DDE47840B4D5FC4F8847B38431CEC38987C9CDF239EEE4"
+    },
+    {
+      "path": "app/src/main/AndroidManifest.xml",
+      "bytes": 2698,
+      "sha256": "5223BFE138EA9353E073DC5550B8E37208EAC4DEDF51A8FF2A14BC52B43F4493"
+    },
+    {
+      "path": "app/src/main/java/com/clouddisc/android/BootReceiver.java",
+      "bytes": 673,
+      "sha256": "592E9DDF5FD4FC74218B7134093A0559AE993D9F6676EB3907776E094D98F238"
+    },
+    {
+      "path": "app/src/main/java/com/clouddisc/android/CloudDiscService.java",
+      "bytes": 27810,
+      "sha256": "A94374B9C94EF8F14A42F967D969AE8CCC7B28B78B0A35D8ACD6228CC62404D2"
+    },
+    {
+      "path": "app/src/main/java/com/clouddisc/android/MainActivity.java",
+      "bytes": 39513,
+      "sha256": "786D8864AA3DFAF50723576AF6F1FC0A4C49341E5C92AD54BC59A757BCE094C1"
+    },
+    {
+      "path": "app/src/main/java/com/clouddisc/android/MediaStorePublisher.java",
+      "bytes": 13299,
+      "sha256": "3E27BCE9CF56BCDDEA903E0D8515C83131E8BAAF629FEA0379B9F3B84A6C1A29"
+    },
+    {
+      "path": "app/src/main/java/com/clouddisc/android/SettingsActivity.java",
+      "bytes": 31778,
+      "sha256": "6F0CECF6DE47B561488EC4264AF773BCC42D275B8AE7DEB84248F234B1720ED3"
+    },
+    {
+      "path": "app/src/main/java/com/clouddisc/android/SourcesActivity.java",
+      "bytes": 7110,
+      "sha256": "075CA4691AC9A0E258778DC1D2085ABC92EF90C30AD1E66BF275AF8C28B499D2"
+    },
+    {
+      "path": "app/src/main/jniLibs/arm64-v8a/libBaiduPCS-Go.so",
+      "bytes": 14745894,
+      "sha256": "9EA93C798A0142F673AA355063D799276E824FE7FFA9E567BC269684947DE5F2"
+    },
+    {
+      "path": "app/src/main/jniLibs/x86_64/libBaiduPCS-Go.so",
+      "bytes": 15773304,
+      "sha256": "9D1E9765341687F449B13D66AFC5977B32FA92B4D2EF9ECFEC8C6D15D47389F8"
+    },
+    {
+      "path": "app/src/main/python/clouddisc_bootstrap.py",
+      "bytes": 13089,
+      "sha256": "3BEAEA17F7D4037F4116BECDEFFA8EDC23C858FFAD30D415DDFE0B5295E288BF"
+    },
+    {
+      "path": "app/src/main/python/yd_api.py",
+      "bytes": 94021,
+      "sha256": "97CC6E9DCDFFEC15DE039E610B52567B0A4C4C955490942A5E02D87B2B83620E"
+    },
+    {
+      "path": "app/src/main/python/yd_catalog.py",
+      "bytes": 21423,
+      "sha256": "0B6142B0E1EAFBAF626189001CDF7D7895627E532045844421E2F84E76E89167"
+    },
+    {
+      "path": "app/src/main/python/yd_netdisk_bdp.py",
+      "bytes": 35633,
+      "sha256": "100C28C484254B29AFD1C3602AACF02B442C8F19052E93EB3E0AD4DA915878F4"
+    },
+    {
+      "path": "app/src/main/python/yd_player.py",
+      "bytes": 14127,
+      "sha256": "AEBF1F5244F6BA42C721D381192AB92DA0BDE74DFA9F10DB6BADBA9B0A2D201A"
+    },
+    {
+      "path": "app/src/main/python/yd_sources.py",
+      "bytes": 9635,
+      "sha256": "18B33E309B461D2F2D70583D1234AE0FEA88E40628FCD6B030B1C9923CB6396A"
+    },
+    {
+      "path": "app/src/main/python/yd_sync.py",
+      "bytes": 57111,
+      "sha256": "D0467E7105ECD8EB7D486086A7B98B2513C47BDDBF5562395B0CFD1131BCE9DF"
+    },
+    {
+      "path": "app/src/main/python/yd_ui.html",
+      "bytes": 119153,
+      "sha256": "A9AC7B39BAD33C7995C75AD18F0260D08B3C465144303DA0013D746A64DF58BD"
+    },
+    {
+      "path": "app/src/main/res/drawable-nodpi/forest_spirits_default.webp",
+      "bytes": 358126,
+      "sha256": "BA430ACD2B0BF14507B96D292B2D03877BA6FA4510E7D0EFEDF8D22897D87653"
+    },
+    {
+      "path": "app/src/main/res/drawable/ic_launcher.xml",
+      "bytes": 546,
+      "sha256": "713029EB40E167230846D18A0B547E77D7F84689DFDBBF96CFCAABD8BD6A21D4"
+    },
+    {
+      "path": "app/src/main/res/values/colors.xml",
+      "bytes": 118,
+      "sha256": "BDF0AF0E509D0C17FE5743749CDF66D618820F88BFC8DD88F6F9DC6EA053FD27"
+    },
+    {
+      "path": "app/src/main/res/values/strings.xml",
+      "bytes": 114,
+      "sha256": "C32764356317F38F63E6AE61A7478C53B44303E1C91EE5D443ED8DE8E0030A54"
+    },
+    {
+      "path": "app/src/main/res/values/styles.xml",
+      "bytes": 905,
+      "sha256": "45C9B3692A1E65C45F20F44B1A9B676AA5381FE0BFC23355062438659605D87A"
+    },
+    {
+      "path": "app/src/main/res/xml/network_security_config.xml",
+      "bytes": 553,
+      "sha256": "4C9DF765E2D0429D99A218A47FB00E2853C65E8360254857D1E74A0801186F81"
+    },
+    {
+      "path": "build.gradle.kts",
+      "bytes": 132,
+      "sha256": "BDACBF0DE44962307AA4375332B508B01758D66C5BD75E549D7F7E2FCA7AD26F"
+    },
+    {
+      "path": "gradle.properties",
+      "bytes": 361,
+      "sha256": "9171E8367B123C68C01CB3499DA50F747B13F66B7ED7856164F9411F59A46E61"
+    },
+    {
+      "path": "gradle/wrapper/gradle-wrapper.jar",
+      "bytes": 43705,
+      "sha256": "81A82AAEA5ABCC8FF68B3DFCB58B3C3C429378EFD98E7433460610FECD7AE45F"
+    },
+    {
+      "path": "gradle/wrapper/gradle-wrapper.properties",
+      "bytes": 250,
+      "sha256": "693FF80DE8A282BE4131E52F78F4C62A7A199B976E6955A09D7F0D47EA4D2C9D"
+    },
+    {
+      "path": "gradlew",
+      "bytes": 8774,
+      "sha256": "C76F16038B4E70B84ED0B3B9E08E82A8ECAF66EC0EFDFDECDECE92520FA3CECB"
+    },
+    {
+      "path": "gradlew.bat",
+      "bytes": 2894,
+      "sha256": "0F3ED8F03B50934CB8C48B15A470D5C20A30A5385825E48B55BCC8EA3D8F8E18"
+    },
+    {
+      "path": "settings.gradle.kts",
+      "bytes": 764,
+      "sha256": "ADC7533D4C14DD5D6E8E0A64625813C5FFA60FF936BBDF06F89F7D4FC7BDE0C8"
+    }
+  ]
+}
